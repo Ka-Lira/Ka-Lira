@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Kalleby Soares Da Silva! 👋
 
-<!--
-**Ka-Lira/Ka-Lira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Full Stack Developer based in Madrid, Spain, specialized in building modern web applications. With a solid background in data analysis, SQL database maintenance, and technical support, I combine strong logical problem-solving skills with modern frontend technologies.
 
-Here are some ideas to get you started:
+🚀 **What I'm focused on:** React, TypeScript, Vite, and Backend-as-a-Service (BaaS) like Supabase.
+🤖 **AI-Driven:** I leverage Generative AI daily to optimize code quality, streamline development, and accelerate my technical learning.
+⚙️ **Agile Mindset:** Experienced in Scrum methodologies, organizing workflows with Trello, and brainstorming architectures on Miro.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+
+- **Frontend:** HTML5, CSS3, JavaScript (ES6+), TypeScript, React, Vite
+- **Backend & Databases:** Node.js, SQL, Supabase, PostgreSQL
+- **Tools & Methodologies:** Git, GitHub, Scrum, Trello, Miro
+
+---
+
+### 💻 Featured Project in Development
+
+**[QueryLab 🔬](https://ka-lira.github.io/QueryLab/)**
+A full-stack interactive web application built to simulate production-ready data querying environments.
+- **Tech Stack:** React + Vite + Supabase (PostgreSQL)
+- **Key Features:** Interactive database querying, dynamic real-time data caching, and advanced user access control (different permissions per user role).
+- *Updated daily!* Check the repository below.
